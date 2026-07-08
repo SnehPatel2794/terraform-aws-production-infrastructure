@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+
+# Variables
+*.tfvars
+
+# Keys
+*.pem
+
+# IDE
+.vscode/
+.idea/
